@@ -70,3 +70,8 @@
 #### Come portare decisioni all'utente (6/12/2026)
 - Prima le conseguenze (cosa succede con sì e con no), poi la soluzione consigliata, poi la domanda. Mai problemi senza soluzione.
 - Obiettivo: minimizzare i token anche nel coordinamento. Messaggi brevi, niente spiegazioni tecniche.
+
+#### Debug e deleghe (decisione utente 6/12/2026)
+- Flusso del debug: Camilla e gli agenti mandano i problemi a questa sessione, che li mette nel backlog e li passa al backend.
+  All'utente non arriva debug, nemmeno una riga: la riga Sistema è stata tolta dal brief.
+- Principio: i compiti a bassa manutenzione e ad alta operatività vanno a ChatGPT, che è più efficiente. Claude resta sul lavoro di giudizio.

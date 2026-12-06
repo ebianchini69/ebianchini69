@@ -37,3 +37,5 @@
 - Il consumo di token è un requisito di esperienza: l'output ingombrante ha esaurito il budget settimanale
   e l'utente è rimasta una settimana senza agenti. Tetto di consumo per agente, budget visibile prima che finisca.
 - Dai dati (registro 23/11-6/12): 0 voti dell'utente su 100 giri, metà righe firmate "Altro", silenzi non rilevati.
+- Nessuna decisione al buio: ogni voce da approvare porta un link all'oggetto da vedere (carrello, post, bozza).
+  Senza vedere l'output l'utente non può approvare.

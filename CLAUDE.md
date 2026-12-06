@@ -75,3 +75,8 @@
 - Flusso del debug: Camilla e gli agenti mandano i problemi a questa sessione, che li mette nel backlog e li passa al backend.
   All'utente non arriva debug, nemmeno una riga: la riga Sistema è stata tolta dal brief.
 - Principio: i compiti a bassa manutenzione e ad alta operatività vanno a ChatGPT, che è più efficiente. Claude resta sul lavoro di giudizio.
+
+#### Carriera: obiettivo unico (dall'utente, 6/12/2026)
+- Obiettivo: più proposte in arrivo. I recruiter trovano il profilo e scrivono loro. La candidatura curata a mano solo in casi rarissimi.
+- Il lavoro sulla carriera è quotidiano, non settimanale. Niente invenzioni: prima cercare skill e repo già esistenti e provati.
+- Successo = l'utente trova un ruolo migliore e spegne l'agente.

@@ -39,3 +39,6 @@
 - Dai dati (registro 23/11-6/12): 0 voti dell'utente su 100 giri, metà righe firmate "Altro", silenzi non rilevati.
 - Nessuna decisione al buio: ogni voce da approvare porta un link all'oggetto da vedere (carrello, post, bozza).
   Senza vedere l'output l'utente non può approvare.
+- Forma del messaggio di Camilla APPROVATA dall'utente il 6/12/2026 (artifact "Messaggio di Camilla"):
+  data, riga Sistema (agenti girati + budget), Decidi (max 3, con link), Fai (max 3, link se c'è un testo),
+  Sappi (max 3, senza link), chiusura con risposta a numeri e "utile/inutile". Mai debug, notizie, altri agenti.

@@ -66,3 +66,7 @@
 - Ruoli, per non fare caos: l'utente è utente e product owner e decide. Questa sessione fa design, coordina le review e tiene
   in ordine i backlog. Il backend costruisce e ripara, e scrive le sue voci nel backlog.
 - Da verificare: le review su più giorni (19/12 per la Spesa, rinnovo delle sessioni Spesa e Carriera il 20/12).
+
+#### Come portare decisioni all'utente (6/12/2026)
+- Prima le conseguenze (cosa succede con sì e con no), poi la soluzione consigliata, poi la domanda. Mai problemi senza soluzione.
+- Obiettivo: minimizzare i token anche nel coordinamento. Messaggi brevi, niente spiegazioni tecniche.

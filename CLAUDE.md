@@ -18,7 +18,8 @@
 
 #### Contesto dal handoff (Notion: "Handoff al service designer del sistema", 6/12/2026)
 - Fonte di verità: la pagina Notion di handoff. Il dettaglio personale resta lì, non in questo repo pubblico.
-- Agenti attivi davvero: 5, su Sonnet. Il resto sono plugin e skill installati. I "33" sono soprattutto rumore di superficie.
+- I 33 sono agenti veri (inventario del 6/12, doc "Inventario del sistema di assistenti"): 9 girano da soli,
+  13 spenti, 7 solo testo su chiamata, il resto da spegnere. La Carriera è un agente a parte con memoria sua.
 - Vincolo forte: per un periodo l'utente userà solo il telefono. Una mod dell'interfaccia di Claude
   gira sul desktop, quindi da sola non basta. L'interfaccia vera è "Lista di Elena" più i messaggi sul telefono.
 - Problemi da risolvere con il design, in ordine:
@@ -27,3 +28,12 @@
   3. Agenti legati al Mac: da evitare finché si lavora solo da telefono.
 - Il piano di rifondazione è fermo. Non riaprirlo senza l'utente.
 - Stile dei messaggi all'utente: italiano, frasi corte, domanda finale, "AI" e non "IA", niente trattino lungo, niente emoji.
+
+#### Principi di esperienza (dall'utente, 6/12/2026)
+- La piacevolezza della UX vale circa il 40% del prodotto. Anche quando funzionava, era sotto un MVP.
+- Un canale solo con una forma fissa: aprendo l'interlocutore si trova sempre la stessa struttura, mai vuota né piena.
+- Il debug non arriva mai all'utente: va nel registro. All'utente al massimo una riga su cosa è rotto e cosa serve.
+- Niente contenuti non richiesti nel messaggio operativo (es. notizie mescolate al debug).
+- Il consumo di token è un requisito di esperienza: l'output ingombrante ha esaurito il budget settimanale
+  e l'utente è rimasta una settimana senza agenti. Tetto di consumo per agente, budget visibile prima che finisca.
+- Dai dati (registro 23/11-6/12): 0 voti dell'utente su 100 giri, metà righe firmate "Altro", silenzi non rilevati.

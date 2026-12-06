@@ -49,4 +49,6 @@
 - Eccezioni con messaggio diretto: guardia mail (urgenze), Carriera solo per il promemoria pausa Open to Work del venerdì,
   Spesa giovedì e venerdì in formato fisso (una domanda, un link, "utile o inutile"). Spesa in prova, rivedere dopo 2 settimane (circa 20/12).
 - Carriera: giro "settimana" spostato a domenica 14:47 (decisione utente).
-- Istruzioni nuove del brief di Camilla: bozza, NON applicate, in attesa del sì dell'utente.
+- Istruzioni nuove del brief di Camilla: APPLICATE il 6/12/2026 con il sì dell'utente. Feriali alle 7:00, forma fissa,
+  mappatura Tipo, riga Sistema solo sugli stop (la percentuale di budget non è leggibile), una lettura in più al giorno per lo stato degli agenti.
+- Richiesta dell'utente (6/12): un unico coordinatore delle review, per evitare il solito caos. Da definire.

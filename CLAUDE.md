@@ -42,3 +42,11 @@
 - Forma del messaggio di Camilla APPROVATA dall'utente il 6/12/2026 (artifact "Messaggio di Camilla"):
   data, riga Sistema (agenti girati + budget), Decidi (max 3, con link), Fai (max 3, link se c'è un testo),
   Sappi (max 3, senza link), chiusura con risposta a numeri e "utile/inutile". Mai debug, notizie, altri agenti.
+
+#### Coordinamento con il backend (sessione "Sistema di agenti", 6/12/2026)
+- Contratto accettato: gli agenti non scrivono all'utente, scrivono righe in "Cose da fare per Elena"
+  (Tipo: Da decidere = Decidi, Da fare = Fai, Promemoria = Sappi; link in Fonte; data in Entro) e firmano il Registro col proprio nome.
+- Eccezioni con messaggio diretto: guardia mail (urgenze), Carriera solo per il promemoria pausa Open to Work del venerdì,
+  Spesa giovedì e venerdì in formato fisso (una domanda, un link, "utile o inutile"). Spesa in prova, rivedere dopo 2 settimane (circa 20/12).
+- Carriera: giro "settimana" spostato a domenica 14:47 (decisione utente).
+- Istruzioni nuove del brief di Camilla: bozza, NON applicate, in attesa del sì dell'utente.

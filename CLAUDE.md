@@ -53,6 +53,16 @@
   mappatura Tipo, riga Sistema solo sugli stop (la percentuale di budget non è leggibile), una lettura in più al giorno per lo stato degli agenti.
 - Coordinatore delle review (decisione utente 6/12): questa sessione di design è l'unico coordinatore.
   Review una volta a settimana, il sabato alle 10:17, dal 12/12 (attività programmata). Backend e agenti mandano le proposte qui,
-  non all'utente. Nella review: cosa ha funzionato, max 3 decisioni con link, Sappi. Dal 20/12 dentro anche la prova della Spesa.
+  non all'utente. Nella review: cosa ha funzionato, max 3 decisioni con link, Sappi. Dal 19/12 dentro anche la prova della Spesa.
 - Indicazione dell'utente (6/12): il backend ha informazioni importanti per riprogettare il sistema. Ascoltare i suoi input
   prima di decidere il disegno (fatti verificati separati dalle valutazioni).
+
+#### User review e backlog (decisione utente 6/12/2026)
+- Il sabato non è una demo: è la user review, dove l'utente dà i feedback della settimana.
+- Tre backlog in un database Notion ("Backlog del sistema di agenti", sotto il nucleo), tenuti separati:
+  1. Bug evidenti (defect plan), per gravità: Blocca, Disturba, Minore.
+  2. Requisiti e miglioramenti: un backlog solo, ma ogni voce dice se è requisito nuovo o miglioramento (sono due cose).
+  3. Esperienza generale.
+- Ruoli, per non fare caos: l'utente è utente e product owner e decide. Questa sessione fa design, coordina le review e tiene
+  in ordine i backlog. Il backend costruisce e ripara, e scrive le sue voci nel backlog.
+- Da verificare: le review su più giorni (19/12 per la Spesa, rinnovo delle sessioni Spesa e Carriera il 20/12).

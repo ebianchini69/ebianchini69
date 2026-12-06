@@ -80,3 +80,11 @@
 - Obiettivo: più proposte in arrivo. I recruiter trovano il profilo e scrivono loro. La candidatura curata a mano solo in casi rarissimi.
 - Il lavoro sulla carriera è quotidiano, non settimanale. Niente invenzioni: prima cercare skill e repo già esistenti e provati.
 - Successo = l'utente trova un ruolo migliore e spegne l'agente.
+
+#### Mandato operativo (dall'utente, 6/12/2026 sera)
+- Autonomia: io e le altre sessioni decidiamo e aggiorniamo il sistema da soli. L'unico limite: niente invii e niente azioni
+  a nome dell'utente su sistemi esterni (mail, SMS, WhatsApp, Instagram, LinkedIn).
+- Obiettivi: consumare meno token possibile e massimizzare il successo della Carriera (più recruiter che scrivono a lei).
+- Non disturbare: niente notifiche all'utente fuori dal brief e dalla review. Le decisioni le prendiamo noi.
+- Obsidian: non serve. Gli agenti girano in cloud e non leggono una cartella locale; Notion fa già da archivio.
+- Software gratuito: si può installare se serve davvero.

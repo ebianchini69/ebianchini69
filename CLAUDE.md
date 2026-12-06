@@ -52,3 +52,5 @@
 - Istruzioni nuove del brief di Camilla: APPLICATE il 6/12/2026 con il sì dell'utente. Feriali alle 7:00, forma fissa,
   mappatura Tipo, riga Sistema solo sugli stop (la percentuale di budget non è leggibile), una lettura in più al giorno per lo stato degli agenti.
 - Richiesta dell'utente (6/12): un unico coordinatore delle review, per evitare il solito caos. Da definire.
+- Indicazione dell'utente (6/12): il backend ha informazioni importanti per riprogettare il sistema. Ascoltare i suoi input
+  prima di decidere il disegno (fatti verificati separati dalle valutazioni).

@@ -88,3 +88,8 @@
 - Non disturbare: niente notifiche all'utente fuori dal brief e dalla review. Le decisioni le prendiamo noi.
 - Obsidian: non serve. Gli agenti girano in cloud e non leggono una cartella locale; Notion fa già da archivio.
 - Software gratuito: si può installare se serve davvero.
+- Vincolo: non invadere lo spazio di lavoro dell'utente (datore di lavoro attuale): niente mail, calendario o documenti di lavoro,
+  salvo la logistica delle trasferte già letta dal brief.
+- Niente più discussioni: agire, poi al massimo domande mirate e chiare, a mattina inoltrata.
+- Verifica offline del 6/12: chiuse 2 righe di sistema in Cose da fare e spostate nel Backlog. Regole agli agenti tramite backend:
+  niente righe di debug, ogni Da decidere con link, firma col nome dell'agente.

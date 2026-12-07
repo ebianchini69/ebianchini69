@@ -93,3 +93,6 @@
 - Niente più discussioni: agire, poi al massimo domande mirate e chiare, a mattina inoltrata.
 - Verifica offline del 6/12: chiuse 2 righe di sistema in Cose da fare e spostate nel Backlog. Regole agli agenti tramite backend:
   niente righe di debug, ogni Da decidere con link, firma col nome dell'agente.
+- Notifiche (7/12): ogni messaggio a questa sessione la sveglia e fa partire una notifica sul telefono dell'utente.
+  Quindi nessuna sessione e nessun agente scrive qui: tutto va nel Backlog e si legge alla review del sabato.
+  Camilla scrive i guasti nel Backlog, non con send_message. Questa sessione parla all'utente solo se è lei a scrivere, o alla review.
